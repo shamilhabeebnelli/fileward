@@ -77,4 +77,4 @@ into a project: a single C99 file with no dependencies.
 
 ## License
 
-MIT. See LICENSE.
+Fork-and-Use License (permission required to modify). See LICENSE.
